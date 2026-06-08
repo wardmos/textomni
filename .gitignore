@@ -1,0 +1,55 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.navigation/
+output.json
+
+# Local configuration (contains machine-specific SDK paths)
+local.properties
+
+# Signing — never commit keystores or their passwords
+*.jks
+*.keystore
+keystore.properties
+release/
+
+# Firebase / Google services
+google-services.json
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+
+# NDK
+.cxx/
+obj/
+
+# Logs & temp
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
+
+# Kotlin
+.kotlin/
+
+# Lint
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
